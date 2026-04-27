@@ -27,7 +27,8 @@ ReplicatedStorage/
     │   │   ├── init        (ModuleScript) ← sdk/Analytics/HashLib/init.lua
     │   │   └── Base64      (ModuleScript) ← sdk/Analytics/HashLib/Base64.lua
     │   ├── PLAY3_Analytics (ModuleScript) ← sdk/Analytics/PLAY3_Analytics.lua
-    │   └── Profileanalyzer (ModuleScript) ← sdk/Analytics/Profileanalyzer.lua
+    │   ├── Profileanalyzer (ModuleScript) ← sdk/Analytics/Profileanalyzer.lua
+    │   └── PurchaseTracker (ModuleScript) ← sdk/Analytics/PurchaseTracker.lua
     ├── Server/             (Folder)
     │   ├── AnimController  (ModuleScript) ← sdk/Server/AnimController.lua
     │   ├── LLMClient       (ModuleScript) ← sdk/Server/LLMClient.lua
@@ -72,6 +73,7 @@ NPCs = {
 - Client-side NPC look-at (no server lag)
 - NPC animations (wave greeting, idle)
 - Session analytics
+- Purchase tracking (reports natural in-game purchases)
 
 ## Custom UI
 

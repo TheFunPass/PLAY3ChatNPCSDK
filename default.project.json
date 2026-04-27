@@ -20,6 +20,9 @@
           },
           "Profileanalyzer": {
             "$path": "sdk/Analytics/Profileanalyzer.lua"
+          },
+          "PurchaseTracker": {
+            "$path": "sdk/Analytics/PurchaseTracker.lua"
           }
         },
         "Server": {

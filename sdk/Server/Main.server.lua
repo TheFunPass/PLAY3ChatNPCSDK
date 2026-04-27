@@ -26,6 +26,11 @@ if AnalyticsFolder then
 	if Analytics then
 		require(Analytics)
 	end
+
+	local PurchaseTracker = AnalyticsFolder:FindFirstChild("PurchaseTracker")
+	if PurchaseTracker then
+		require(PurchaseTracker)
+	end
 end
 
 local function log(...)
