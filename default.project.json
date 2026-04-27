@@ -1,0 +1,69 @@
+{
+  "name": "PLAY3ChatNPC",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "PLAY3_MODULES": {
+        "$className": "Folder",
+        "Config": {
+          "$path": "sdk/Config.lua"
+        },
+        "Analytics": {
+          "$className": "Folder",
+          "HashLib": {
+            "$path": "sdk/Analytics/HashLib"
+          },
+          "PLAY3_Analytics": {
+            "$path": "sdk/Analytics/PLAY3_Analytics.lua"
+          },
+          "Profileanalyzer": {
+            "$path": "sdk/Analytics/Profileanalyzer.lua"
+          }
+        },
+        "Server": {
+          "$className": "Folder",
+          "AnimController": {
+            "$path": "sdk/Server/AnimController.lua"
+          },
+          "LLMClient": {
+            "$path": "sdk/Server/LLMClient.lua"
+          },
+          "PromptBinder": {
+            "$path": "sdk/Server/PromptBinder.lua"
+          }
+        },
+        "Shared": {
+          "$className": "Folder",
+          "Remotes": {
+            "$path": "sdk/Shared/Remotes.lua"
+          }
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "PLAY3_SERVER": {
+        "$className": "Folder",
+        "Main": {
+          "$path": "sdk/Server/Main.server.lua"
+        }
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "PLAY3Client": {
+          "$className": "Folder",
+          "NPCChatClient": {
+            "$path": "sdk/Client/NPCChatClient.client.lua"
+          }
+        }
+      }
+    }
+  }
+}
